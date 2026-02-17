@@ -281,7 +281,7 @@ struct GSavePostingReserveCatalog {                 /* 0x2e8 big, align 4 */
 };
 struct GSavePlayer {                                /* 0x35ac8 big, align 8 */
   s_7b602b39                         _d35a9251;                                 // @0x0 size 0x4, align 4
-  s8                                 _18fdb93f;                                 // @0x4 size 0x1, align 1
+  s8                                 VillagerIndex;                             // @0x4 size 0x1, align 1
   u8 gap_5[3];
   GSavePlayerLookPack                LookPack;                                  // @0x8 size 0xaf90, align 8
   GSavePlayerId                      PlayerId;                                  // @0xaf98 size 0x38, align 4

@@ -4528,7 +4528,7 @@
                 },
                 {
                     "id": 419281215,
-                    "name": "_18fdb93f",
+                    "name": "VillagerIndex",
                     "type": 2391922858,
                     "size": 1,
                     "offset": 16,
@@ -8646,6 +8646,18 @@
                     "alignment": 1
                 },
                 {
+                    "id": 541898799,
+                    "name": "Reserve",
+                    "type": 1700537250,
+                    "size": 1,
+                    "offset": 169951,
+                    "length": [
+                        1,
+                        1
+                    ],
+                    "alignment": 1
+                },
+                {
                     "id": 3043949017,
                     "name": "_b56ef9d9",
                     "type": 271399315,
@@ -8886,6 +8898,18 @@
                         1
                     ],
                     "alignment": 4
+                },
+                {
+                    "id": 661657251,
+                    "name": "ClothType",
+                    "type": 1700537250,
+                    "size": 1,
+                    "offset": 16532,
+                    "length": [
+                        1,
+                        1
+                    ],
+                    "alignment": 1
                 }
             ]
         },

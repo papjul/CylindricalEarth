@@ -515,7 +515,7 @@ struct GSavePostingReserveCatalog {                 /* 0x2ec big, align 4 */
 };
 struct GSavePlayer {                                /* 0x36940 big, align 16 */
   s_7b602b39                         _d35a9251;                                 // @0x0 size 0x10, align 16
-  s8                                 _18fdb93f;                                 // @0x10 size 0x1, align 1
+  s8                                 VillagerIndex;                             // @0x10 size 0x1, align 1
   u8 gap_11[7];
   GSavePlayerLookPack                LookPack;                                  // @0x18 size 0xaf90, align 8
   GSavePlayerId                      PlayerId;                                  // @0xafa8 size 0x38, align 4
@@ -1005,7 +1005,7 @@ struct s_53b236ef {                                 /* 0x297e8 big, align 8 */
   s_9d04750f                         NpcPlacementBuffer[38];                    // @0x0 size 0x1178, align 8
   u32                                NpcPairList[3];                            // @0x297d0 size 0x4, align 4
   u8                                 SelectRateList[3];                         // @0x297dc size 0x1, align 1
-  u8 gap_297df[1];
+  u8                                 Reserve;                                   // @0x297df size 0x1, align 1
   u32                                _b56ef9d9;                                 // @0x297e0 size 0x4, align 4
 };
 struct GSaveWherearenMainIsland {                   /* 0x77f18 big, align 8 */
@@ -1030,6 +1030,7 @@ struct GSaveWherearenFacilityWorkData {             /* 0x4098 big, align 4 */
   u16                                FacilityUID;                               // @0x408c size 0x2, align 2
   u16                                _f24089aa;                                 // @0x408e size 0x2, align 2
   s32                                EditTime;                                  // @0x4090 size 0x4, align 4
+  u8                                 ClothType;                                 // @0x4094 size 0x1, align 1
 };
 struct GSaveWherearenFacilityHospital {             /* 0x408c big, align 4 */
   GSaveWherearenFacilityEditData     EditData;                                  // @0x0 size 0x408c, align 4
